@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "91466477457",
+    "firebase_url": "https://cafemanager-8f51d-default-rtdb.firebaseio.com",
+    "project_id": "cafemanager-8f51d",
+    "storage_bucket": "cafemanager-8f51d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91466477457:android:097fe8b35e5223c61a7430",
+        "android_client_info": {
+          "package_name": "com.pro.shopfee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRmBecDzV6fgxGV7MnSCa_sLsryQpPCAo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
